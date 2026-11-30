@@ -1,0 +1,39 @@
+# Raw data is never committed (only data/sample/ is)
+data/raw/*
+!data/raw/.gitkeep
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local Spark / Delta
+.cache/
+spark-warehouse/
+metastore_db/
+derby.log
+*.log
+
+# Secrets
+.env
+.env.*
+*.pem
+*.pfx
+
+# Power BI Desktop project local files (per Microsoft PBIP guidance)
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/

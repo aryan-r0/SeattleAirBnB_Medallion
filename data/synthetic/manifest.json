@@ -1,0 +1,41 @@
+{
+  "generator": "tools/synthesize/generate_synthetic.py",
+  "seed": 20160104,
+  "data_origin": "synthetic_v1",
+  "WARNING": "SYNTHETIC data anchored to the real 2016-01-04 Inside Airbnb Seattle scrape. Never present as observed facts.",
+  "row_counts": {
+    "bookings.csv": 161705,
+    "guests.csv": 160778,
+    "review_ratings.csv": 84053,
+    "listing_snapshots_history.csv": 9052,
+    "calendar_history_2015.csv": 939212,
+    "calendar_status_2016.csv": 1393570,
+    "kpi_targets.csv": 25,
+    "neighbourhood_centroids.csv": 87
+  },
+  "booking_status_counts": {
+    "completed": 143547,
+    "cancelled_by_guest": 9829,
+    "confirmed_future": 7533,
+    "cancelled_by_host": 796
+  },
+  "calendar_2016_status_counts": {
+    "available": 934542,
+    "blocked": 437438,
+    "booked": 21590
+  },
+  "injected_defects": {
+    "review_to_checkout_lag_days_p50_p95_max": [
+      2.0,
+      7.0,
+      15
+    ],
+    "unreviewed_stays_not_placed_no_gap": 8350,
+    "bookings_exact_duplicate_rows (API retry)": 161,
+    "bookings_guests_blank": 323,
+    "bookings_booking_ts_us_format_MM/DD/YYYY": 807,
+    "bookings_total_guest_price_currency_string": "all rows ('$1,234.56' like listings.price)",
+    "guests_country_code_blank": 4823,
+    "guests_country_code_lowercase": 1607
+  }
+}
