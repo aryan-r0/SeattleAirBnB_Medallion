@@ -3,6 +3,7 @@
 | Path | In Git? | Contents |
 |---|---|---|
 | `raw/` | **No** (git-ignored) | Put the original `SeattleAirBnB.zip` (or its 3 CSVs) here for local profiling and full-data tests |
+| `synthetic/` | Yes (16.7 MB zip) | **SYNTHETIC** companion tables (`data_origin = synthetic_v1`): bookings, guests, per-review ratings, 2015 calendar history, 2016 booked/blocked status, quarterly snapshots, KPI targets. See `docs/07_synthetic_data_and_reevaluation.md`. Regenerate with `tools/synthesize/generate_synthetic.py` |
 | `sample/` | Yes (≈1.3 MB) | Deterministic 60-listing fixture with every known defect, plus `manifest.json` (counts and the edge-case → listing_id map) |
 
 ## Expected raw files (verify before use)

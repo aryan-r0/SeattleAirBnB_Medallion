@@ -25,6 +25,7 @@ Git integration and deployment pipelines.
 | 8 | Golden expectations (counts, checksums, anomalies, KPI baselines) | [`docs/assets/raw_data_profile.json`](docs/assets/raw_data_profile.json) |
 | 9 | Reproducible profiler and test-fixture builder | [`tools/`](tools/) |
 | 10 | 60-listing edge-case fixture for tests | [`data/sample/`](data/sample/) |
+| 11 | **Synthetic companion data** (bookings, guests, ratings, history) and re-evaluation: **6.6 → 8.9** | [`docs/07_synthetic_data_and_reevaluation.md`](docs/07_synthetic_data_and_reevaluation.md), [`data/synthetic/`](data/synthetic/) |
 
 ## Dataset at a glance
 

@@ -1,0 +1,71 @@
+{
+  "hard_checks": {
+    "no_overlapping_stays_per_listing": true,
+    "every_guest_review_has_a_rating": true,
+    "every_guest_review_linked_to_completed_booking": true,
+    "review_never_before_checkout": true,
+    "host_cancellations_equal_automated_postings": true,
+    "calendar_2016_rows_equal_real": true,
+    "calendar_2016_available_matches_real": true,
+    "future_booking_nights_equal_booked_calendar_days": true,
+    "snapshot_number_of_reviews_equals_real_counts": true,
+    "all_booking_guests_exist_in_guests": true,
+    "bookings_listing_ids_exist": true
+  },
+  "realism": {
+    "review_lag_days_after_checkout": {
+      "p50": 2.0,
+      "p90": 6.0,
+      "share_within_14d": 1.0
+    },
+    "calendar_2016_split": {
+      "available": 934542,
+      "blocked": 437438,
+      "booked": 21590
+    },
+    "corr_listing_mean_rating_vs_real_review_scores_rating": 0.952,
+    "mean_abs_error_listing_rating_points_0_100": 1.21,
+    "corr_review_rating_vs_text_sentiment": 0.797,
+    "rating_distribution": {
+      "1": 0.0061,
+      "2": 0.0062,
+      "3": 0.0187,
+      "4": 0.1878,
+      "5": 0.7812
+    },
+    "corr_booking_nightly_rate_vs_listing_base_price": 0.989,
+    "corr_2015_booked_occupancy_vs_inside_airbnb_model": 0.851,
+    "median_2015_booked_occupancy_active_listings": 0.2006,
+    "revenue_2015_completed_accommodation_usd": 30049784.0,
+    "avg_nights_completed": 3.02,
+    "booking_status_counts": {
+      "completed": 143402,
+      "cancelled_by_guest": 9819,
+      "confirmed_future": 7527,
+      "cancelled_by_host": 796
+    },
+    "reviewer_country_top": {
+      "US": 0.7436,
+      "CA": 0.088,
+      "GB": 0.0589,
+      "AU": 0.0382,
+      "": 0.0301,
+      "IE": 0.01,
+      "NZ": 0.0098,
+      "SG": 0.0096
+    },
+    "party_type_mix": {
+      "couple": 0.4497,
+      "solo": 0.3092,
+      "family": 0.1095,
+      "group": 0.0669,
+      "business": 0.0647
+    },
+    "lead_time_days_p50_p90": [
+      24.0,
+      91.0
+    ],
+    "seasonality_peak_to_trough_rate_ratio": 1.34
+  },
+  "all_hard_checks_pass": true
+}

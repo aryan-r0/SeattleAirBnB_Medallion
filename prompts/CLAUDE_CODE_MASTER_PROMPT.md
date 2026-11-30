@@ -70,6 +70,14 @@ must have a real job** (see the component map in doc 05 §3).
 | `data/sample/` + `manifest.json` | 60-listing fixture holding every edge case (for unit and integration tests) |
 | `tools/profile_raw_data.py`, `tools/make_sample_fixture.py` | Reproducible profiling and fixture generation |
 
+**Synthetic companion data (optional, Extended tier):** `data/synthetic/SeattleAirBnB_synthetic_v1.zip`,
+specified in `docs/07_synthetic_data_and_reevaluation.md` and checked by
+`tools/synthesize/validate_synthetic.py`. Ingest it into a separate landing folder and `bronze_synthetic`
+schema, carry `data_origin` through every layer, build `fact_booking`, `fact_listing_day_status` and
+`dim_guest` from it, and put every measure based on it in a **Synthetic** display folder with a
+*(synthetic)* label. Never blend synthetic values into observed or estimated KPIs, and never present them
+as facts.
+
 Raw data: `data/raw/SeattleAirBnB.zip` (git-ignored). If it's missing, check the session's uploads,
 otherwise ask the human. Verify the SHA-256 of each CSV against the profile before using it.
 
