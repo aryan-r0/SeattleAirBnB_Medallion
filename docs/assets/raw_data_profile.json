@@ -1,0 +1,1608 @@
+{
+  "dataset": "Inside Airbnb - Seattle, WA (scrape 2016-01-04)",
+  "generated_utc": "2026-11-30T06:35:40+00:00",
+  "files": {
+    "listings.csv": {
+      "bytes": 16871061,
+      "sha256": "7960e038e927eb8d6a82095e31bb19e2be4d2e77b322c0e3831b6cdad0f752dc",
+      "physical_lines_incl_header": 10467,
+      "logical_records": 3818,
+      "columns": 92,
+      "column_names": [
+        "id",
+        "listing_url",
+        "scrape_id",
+        "last_scraped",
+        "name",
+        "summary",
+        "space",
+        "description",
+        "experiences_offered",
+        "neighborhood_overview",
+        "notes",
+        "transit",
+        "thumbnail_url",
+        "medium_url",
+        "picture_url",
+        "xl_picture_url",
+        "host_id",
+        "host_url",
+        "host_name",
+        "host_since",
+        "host_location",
+        "host_about",
+        "host_response_time",
+        "host_response_rate",
+        "host_acceptance_rate",
+        "host_is_superhost",
+        "host_thumbnail_url",
+        "host_picture_url",
+        "host_neighbourhood",
+        "host_listings_count",
+        "host_total_listings_count",
+        "host_verifications",
+        "host_has_profile_pic",
+        "host_identity_verified",
+        "street",
+        "neighbourhood",
+        "neighbourhood_cleansed",
+        "neighbourhood_group_cleansed",
+        "city",
+        "state",
+        "zipcode",
+        "market",
+        "smart_location",
+        "country_code",
+        "country",
+        "latitude",
+        "longitude",
+        "is_location_exact",
+        "property_type",
+        "room_type",
+        "accommodates",
+        "bathrooms",
+        "bedrooms",
+        "beds",
+        "bed_type",
+        "amenities",
+        "square_feet",
+        "price",
+        "weekly_price",
+        "monthly_price",
+        "security_deposit",
+        "cleaning_fee",
+        "guests_included",
+        "extra_people",
+        "minimum_nights",
+        "maximum_nights",
+        "calendar_updated",
+        "has_availability",
+        "availability_30",
+        "availability_60",
+        "availability_90",
+        "availability_365",
+        "calendar_last_scraped",
+        "number_of_reviews",
+        "first_review",
+        "last_review",
+        "review_scores_rating",
+        "review_scores_accuracy",
+        "review_scores_cleanliness",
+        "review_scores_checkin",
+        "review_scores_communication",
+        "review_scores_location",
+        "review_scores_value",
+        "requires_license",
+        "license",
+        "jurisdiction_names",
+        "instant_bookable",
+        "cancellation_policy",
+        "require_guest_profile_picture",
+        "require_guest_phone_verification",
+        "calculated_host_listings_count",
+        "reviews_per_month"
+      ],
+      "column_profile": [
+        {
+          "column": "id",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 3818,
+          "max_length": 8,
+          "sample_values": [
+            "241032",
+            "953595",
+            "3308979"
+          ]
+        },
+        {
+          "column": "listing_url",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 3818,
+          "max_length": 37,
+          "sample_values": [
+            "https://www.airbnb.com/rooms/241032",
+            "https://www.airbnb.com/rooms/953595",
+            "https://www.airbnb.com/rooms/3308979"
+          ]
+        },
+        {
+          "column": "scrape_id",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 1,
+          "max_length": 14,
+          "sample_values": [
+            "20160104002432"
+          ]
+        },
+        {
+          "column": "last_scraped",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 1,
+          "max_length": 10,
+          "sample_values": [
+            "2016-01-04"
+          ]
+        },
+        {
+          "column": "name",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 3792,
+          "max_length": 36
+        },
+        {
+          "column": "summary",
+          "blank": 177,
+          "blank_pct": 4.64,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 3478,
+          "max_length": 1000
+        },
+        {
+          "column": "space",
+          "blank": 569,
+          "blank_pct": 14.9,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 3119,
+          "max_length": 1000
+        },
+        {
+          "column": "description",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 3742,
+          "max_length": 1000
+        },
+        {
+          "column": "experiences_offered",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {
+            "none": 3818
+          },
+          "distinct_non_blank": 1,
+          "max_length": 4,
+          "sample_values": [
+            "none"
+          ]
+        },
+        {
+          "column": "neighborhood_overview",
+          "blank": 1032,
+          "blank_pct": 27.03,
+          "pseudo_null_tokens": {
+            "-": 1
+          },
+          "distinct_non_blank": 2506,
+          "max_length": 1000
+        },
+        {
+          "column": "notes",
+          "blank": 1602,
+          "blank_pct": 41.96,
+          "pseudo_null_tokens": {
+            "n/a": 3,
+            "na": 1
+          },
+          "distinct_non_blank": 2001,
+          "max_length": 1000
+        },
+        {
+          "column": "transit",
+          "blank": 934,
+          "blank_pct": 24.46,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 2574,
+          "max_length": 1000
+        },
+        {
+          "column": "thumbnail_url",
+          "blank": 320,
+          "blank_pct": 8.38,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 3498,
+          "max_length": 150,
+          "sample_values": [
+            "https://a0.muscache.com/ac/pictures/14409893/f8e3ed8d_original.jpg?interpolation=lanczos-none&size=small&output-format=jpg&output-quality=70",
+            "https://a2.muscache.com/ac/pictures/84791950/f83d59ea_original.jpg?interpolation=lanczos-none&size=small&output-format=jpg&output-quality=70",
+            "https://a2.muscache.com/ac/pictures/26505642/2c3a36d7_original.jpg?interpolation=lanczos-none&size=small&output-format=jpg&output-quality=70"
+          ]
+        },
+        {
+          "column": "medium_url",
+          "blank": 320,
+          "blank_pct": 8.38,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 3498,
+          "max_length": 94,
+          "sample_values": [
+            "https://a0.muscache.com/im/pictures/14409893/f8e3ed8d_original.jpg?aki_policy=medium",
+            "https://a2.muscache.com/im/pictures/84791950/f83d59ea_original.jpg?aki_policy=medium",
+            "https://a2.muscache.com/im/pictures/26505642/2c3a36d7_original.jpg?aki_policy=medium"
+          ]
+        },
+        {
+          "column": "picture_url",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 3818,
+          "max_length": 156,
+          "sample_values": [
+            "https://a1.muscache.com/ac/pictures/67560560/cfe47d69_original.jpg?interpolation=lanczos-none&size=large_cover&output-format=jpg&output-quality=70",
+            "https://a0.muscache.com/ac/pictures/14409893/f8e3ed8d_original.jpg?interpolation=lanczos-none&size=large_cover&output-format=jpg&output-quality=70",
+            "https://a2.muscache.com/ac/pictures/b4324e0f-a41b-4614-85a5-0e58c1983b99.jpg?interpolation=lanczos-none&size=large_cover&output-format=jpg&output-quality=70"
+          ]
+        },
+        {
+          "column": "xl_picture_url",
+          "blank": 320,
+          "blank_pct": 8.38,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 3498,
+          "max_length": 158,
+          "sample_values": [
+            "https://a0.muscache.com/ac/pictures/14409893/f8e3ed8d_original.jpg?interpolation=lanczos-none&size=x_large_cover&output-format=jpg&output-quality=70",
+            "https://a2.muscache.com/ac/pictures/84791950/f83d59ea_original.jpg?interpolation=lanczos-none&size=x_large_cover&output-format=jpg&output-quality=70",
+            "https://a2.muscache.com/ac/pictures/26505642/2c3a36d7_original.jpg?interpolation=lanczos-none&size=x_large_cover&output-format=jpg&output-quality=70"
+          ]
+        },
+        {
+          "column": "host_id",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 2751,
+          "max_length": 8,
+          "sample_values": [
+            "956883",
+            "5177328",
+            "16708587"
+          ]
+        },
+        {
+          "column": "host_url",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 2751,
+          "max_length": 42,
+          "sample_values": [
+            "https://www.airbnb.com/users/show/956883",
+            "https://www.airbnb.com/users/show/5177328",
+            "https://www.airbnb.com/users/show/16708587"
+          ]
+        },
+        {
+          "column": "host_name",
+          "blank": 2,
+          "blank_pct": 0.05,
+          "pseudo_null_tokens": {
+            "nan": 1
+          },
+          "distinct_non_blank": 1466,
+          "max_length": 28
+        },
+        {
+          "column": "host_since",
+          "blank": 2,
+          "blank_pct": 0.05,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 1380,
+          "max_length": 10,
+          "sample_values": [
+            "2011-08-11",
+            "2013-02-21",
+            "2014-06-12"
+          ]
+        },
+        {
+          "column": "host_location",
+          "blank": 8,
+          "blank_pct": 0.21,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 120,
+          "max_length": 66
+        },
+        {
+          "column": "host_about",
+          "blank": 859,
+          "blank_pct": 22.5,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 2011,
+          "max_length": 4354
+        },
+        {
+          "column": "host_response_time",
+          "blank": 2,
+          "blank_pct": 0.05,
+          "pseudo_null_tokens": {
+            "n/a": 521
+          },
+          "distinct_non_blank": 5,
+          "max_length": 18,
+          "sample_values": [
+            "within a few hours",
+            "within an hour",
+            "N/A"
+          ]
+        },
+        {
+          "column": "host_response_rate",
+          "blank": 2,
+          "blank_pct": 0.05,
+          "pseudo_null_tokens": {
+            "n/a": 521
+          },
+          "distinct_non_blank": 46,
+          "max_length": 4,
+          "sample_values": [
+            "96%",
+            "98%",
+            "67%"
+          ]
+        },
+        {
+          "column": "host_acceptance_rate",
+          "blank": 2,
+          "blank_pct": 0.05,
+          "pseudo_null_tokens": {
+            "n/a": 771
+          },
+          "distinct_non_blank": 3,
+          "max_length": 4,
+          "sample_values": [
+            "100%",
+            "N/A",
+            "0%"
+          ]
+        },
+        {
+          "column": "host_is_superhost",
+          "blank": 2,
+          "blank_pct": 0.05,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 2,
+          "max_length": 1,
+          "sample_values": [
+            "f",
+            "t"
+          ]
+        },
+        {
+          "column": "host_thumbnail_url",
+          "blank": 2,
+          "blank_pct": 0.05,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 2743,
+          "max_length": 178,
+          "sample_values": [
+            "https://a0.muscache.com/ac/users/956883/profile_pic/1318103129/original.jpg?interpolation=lanczos-none&crop=w:w;*,*&crop=h:h;*,*&resize=50:*&output-format=jpg&output-quality=70",
+            "https://a0.muscache.com/ac/users/5177328/profile_pic/1361540767/original.jpg?interpolation=lanczos-none&crop=w:w;*,*&crop=h:h;*,*&resize=50:*&output-format=jpg&output-quality=70",
+            "https://a1.muscache.com/ac/users/16708587/profile_pic/1428941043/original.jpg?interpolation=lanczos-none&crop=w:w;*,*&crop=h:h;*,*&resize=50:*&output-format=jpg&output-quality=70"
+          ]
+        },
+        {
+          "column": "host_picture_url",
+          "blank": 2,
+          "blank_pct": 0.05,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 2743,
+          "max_length": 179,
+          "sample_values": [
+            "https://a0.muscache.com/ac/users/956883/profile_pic/1318103129/original.jpg?interpolation=lanczos-none&crop=w:w;*,*&crop=h:h;*,*&resize=225:*&output-format=jpg&output-quality=70",
+            "https://a0.muscache.com/ac/users/5177328/profile_pic/1361540767/original.jpg?interpolation=lanczos-none&crop=w:w;*,*&crop=h:h;*,*&resize=225:*&output-format=jpg&output-quality=70",
+            "https://a1.muscache.com/ac/users/16708587/profile_pic/1428941043/original.jpg?interpolation=lanczos-none&crop=w:w;*,*&crop=h:h;*,*&resize=225:*&output-format=jpg&output-quality=70"
+          ]
+        },
+        {
+          "column": "host_neighbourhood",
+          "blank": 300,
+          "blank_pct": 7.86,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 102,
+          "max_length": 25,
+          "sample_values": [
+            "Queen Anne",
+            "Ballard",
+            "Belltown"
+          ]
+        },
+        {
+          "column": "host_listings_count",
+          "blank": 2,
+          "blank_pct": 0.05,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 27,
+          "max_length": 3,
+          "sample_values": [
+            "3",
+            "6",
+            "2"
+          ]
+        },
+        {
+          "column": "host_total_listings_count",
+          "blank": 2,
+          "blank_pct": 0.05,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 27,
+          "max_length": 3,
+          "sample_values": [
+            "3",
+            "6",
+            "2"
+          ]
+        },
+        {
+          "column": "host_verifications",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {
+            "none": 2,
+            "[]": 1
+          },
+          "distinct_non_blank": 116,
+          "max_length": 87,
+          "sample_values": [
+            "['email', 'phone', 'reviews', 'kba']",
+            "['email', 'phone', 'facebook', 'linkedin', 'reviews', 'jumio']",
+            "['email', 'phone', 'google', 'reviews', 'jumio']"
+          ]
+        },
+        {
+          "column": "host_has_profile_pic",
+          "blank": 2,
+          "blank_pct": 0.05,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 2,
+          "max_length": 1,
+          "sample_values": [
+            "t",
+            "f"
+          ]
+        },
+        {
+          "column": "host_identity_verified",
+          "blank": 2,
+          "blank_pct": 0.05,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 2,
+          "max_length": 1,
+          "sample_values": [
+            "t",
+            "f"
+          ]
+        },
+        {
+          "column": "street",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 1442,
+          "max_length": 85
+        },
+        {
+          "column": "neighbourhood",
+          "blank": 416,
+          "blank_pct": 10.9,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 81,
+          "max_length": 25,
+          "sample_values": [
+            "Queen Anne",
+            "Ballard",
+            "Phinney Ridge"
+          ]
+        },
+        {
+          "column": "neighbourhood_cleansed",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 87,
+          "max_length": 25,
+          "sample_values": [
+            "West Queen Anne",
+            "Adams",
+            "West Woodland"
+          ]
+        },
+        {
+          "column": "neighbourhood_group_cleansed",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 17,
+          "max_length": 19,
+          "sample_values": [
+            "Queen Anne",
+            "Ballard",
+            "Other neighborhoods"
+          ]
+        },
+        {
+          "column": "city",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 7,
+          "max_length": 21,
+          "sample_values": [
+            "Seattle",
+            "Ballard, Seattle",
+            "West Seattle"
+          ]
+        },
+        {
+          "column": "state",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 2,
+          "max_length": 2,
+          "sample_values": [
+            "WA",
+            "wa"
+          ]
+        },
+        {
+          "column": "zipcode",
+          "blank": 7,
+          "blank_pct": 0.18,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 28,
+          "max_length": 8,
+          "sample_values": [
+            "98119",
+            "98109",
+            "98107"
+          ]
+        },
+        {
+          "column": "market",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 1,
+          "max_length": 7,
+          "sample_values": [
+            "Seattle"
+          ]
+        },
+        {
+          "column": "smart_location",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 7,
+          "max_length": 25,
+          "sample_values": [
+            "Seattle, WA",
+            "Ballard, Seattle, WA",
+            "West Seattle, WA"
+          ]
+        },
+        {
+          "column": "country_code",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 1,
+          "max_length": 2,
+          "sample_values": [
+            "US"
+          ]
+        },
+        {
+          "column": "country",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 1,
+          "max_length": 13,
+          "sample_values": [
+            "United States"
+          ]
+        },
+        {
+          "column": "latitude",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 3818,
+          "max_length": 18,
+          "sample_values": [
+            "47.636289038357184",
+            "47.63912312136253",
+            "47.629724131577355"
+          ]
+        },
+        {
+          "column": "longitude",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 3818,
+          "max_length": 19,
+          "sample_values": [
+            "-122.37102519997765",
+            "-122.36566646439582",
+            "-122.3694831756176"
+          ]
+        },
+        {
+          "column": "is_location_exact",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 2,
+          "max_length": 1,
+          "sample_values": [
+            "t",
+            "f"
+          ]
+        },
+        {
+          "column": "property_type",
+          "blank": 1,
+          "blank_pct": 0.03,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 16,
+          "max_length": 15,
+          "sample_values": [
+            "Apartment",
+            "House",
+            "Cabin"
+          ]
+        },
+        {
+          "column": "room_type",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 3,
+          "max_length": 15,
+          "sample_values": [
+            "Entire home/apt",
+            "Private room",
+            "Shared room"
+          ]
+        },
+        {
+          "column": "accommodates",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 15,
+          "max_length": 2,
+          "sample_values": [
+            "4",
+            "11",
+            "3"
+          ]
+        },
+        {
+          "column": "bathrooms",
+          "blank": 16,
+          "blank_pct": 0.42,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 12,
+          "max_length": 3,
+          "sample_values": [
+            "1.0",
+            "4.5",
+            "2.0"
+          ]
+        },
+        {
+          "column": "bedrooms",
+          "blank": 6,
+          "blank_pct": 0.16,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 8,
+          "max_length": 1,
+          "sample_values": [
+            "1",
+            "5",
+            "0"
+          ]
+        },
+        {
+          "column": "beds",
+          "blank": 1,
+          "blank_pct": 0.03,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 11,
+          "max_length": 2,
+          "sample_values": [
+            "1",
+            "7",
+            "2"
+          ]
+        },
+        {
+          "column": "bed_type",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 5,
+          "max_length": 13,
+          "sample_values": [
+            "Real Bed",
+            "Futon",
+            "Pull-out Sofa"
+          ]
+        },
+        {
+          "column": "amenities",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {
+            "{}": 45
+          },
+          "distinct_non_blank": 3284,
+          "max_length": 457,
+          "sample_values": [
+            "{TV,\"Cable TV\",Internet,\"Wireless Internet\",\"Air Conditioning\",Kitchen,Heating,\"Family/Kid Friendly\",Washer,Dryer}",
+            "{TV,Internet,\"Wireless Internet\",Kitchen,\"Free Parking on Premises\",\"Buzzer/Wireless Intercom\",Heating,\"Family/Kid Friendly\",Washer,Dryer,\"Smoke Detector\",\"Carbon Monoxide Detector\",\"First Aid Kit\",\"Safety Card\",\"Fire Extinguisher\",Essentials}",
+            "{TV,\"Cable TV\",Internet,\"Wireless Internet\",\"Air Conditioning\",Kitchen,\"Free Parking on Premises\",\"Pets Allowed\",\"Pets live on this property\",Dog(s),Cat(s),\"Hot Tub\",\"Indoor Fireplace\",Heating,\"Family/Kid Friendly\",Washer,Dryer,\"Smoke Detector\",\"Carbon Monoxide Detector\",Essentials,Shampoo}"
+          ]
+        },
+        {
+          "column": "square_feet",
+          "blank": 3721,
+          "blank_pct": 97.46,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 47,
+          "max_length": 4,
+          "sample_values": [
+            "400",
+            "485",
+            "800"
+          ]
+        },
+        {
+          "column": "price",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 273,
+          "max_length": 9,
+          "sample_values": [
+            "$85.00",
+            "$150.00",
+            "$975.00"
+          ]
+        },
+        {
+          "column": "weekly_price",
+          "blank": 1809,
+          "blank_pct": 47.38,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 395,
+          "max_length": 9,
+          "sample_values": [
+            "$1,000.00",
+            "$650.00",
+            "$800.00"
+          ]
+        },
+        {
+          "column": "monthly_price",
+          "blank": 2301,
+          "blank_pct": 60.27,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 356,
+          "max_length": 10,
+          "sample_values": [
+            "$3,000.00",
+            "$2,300.00",
+            "$1,700.00"
+          ]
+        },
+        {
+          "column": "security_deposit",
+          "blank": 1952,
+          "blank_pct": 51.13,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 46,
+          "max_length": 9,
+          "sample_values": [
+            "$100.00",
+            "$1,000.00",
+            "$700.00"
+          ]
+        },
+        {
+          "column": "cleaning_fee",
+          "blank": 1030,
+          "blank_pct": 26.98,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 118,
+          "max_length": 7,
+          "sample_values": [
+            "$40.00",
+            "$300.00",
+            "$125.00"
+          ]
+        },
+        {
+          "column": "guests_included",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 15,
+          "max_length": 2,
+          "sample_values": [
+            "2",
+            "1",
+            "10"
+          ]
+        },
+        {
+          "column": "extra_people",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 45,
+          "max_length": 7,
+          "sample_values": [
+            "$5.00",
+            "$0.00",
+            "$25.00"
+          ]
+        },
+        {
+          "column": "minimum_nights",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 22,
+          "max_length": 4,
+          "sample_values": [
+            "1",
+            "2",
+            "4"
+          ]
+        },
+        {
+          "column": "maximum_nights",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 68,
+          "max_length": 6,
+          "sample_values": [
+            "365",
+            "90",
+            "30"
+          ]
+        },
+        {
+          "column": "calendar_updated",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 34,
+          "max_length": 13,
+          "sample_values": [
+            "4 weeks ago",
+            "today",
+            "5 weeks ago"
+          ]
+        },
+        {
+          "column": "has_availability",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 1,
+          "max_length": 1,
+          "sample_values": [
+            "t"
+          ]
+        },
+        {
+          "column": "availability_30",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 31,
+          "max_length": 2,
+          "sample_values": [
+            "14",
+            "13",
+            "1"
+          ]
+        },
+        {
+          "column": "availability_60",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 61,
+          "max_length": 2,
+          "sample_values": [
+            "41",
+            "13",
+            "6"
+          ]
+        },
+        {
+          "column": "availability_90",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 91,
+          "max_length": 2,
+          "sample_values": [
+            "71",
+            "16",
+            "17"
+          ]
+        },
+        {
+          "column": "availability_365",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 363,
+          "max_length": 3,
+          "sample_values": [
+            "346",
+            "291",
+            "220"
+          ]
+        },
+        {
+          "column": "calendar_last_scraped",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 1,
+          "max_length": 10,
+          "sample_values": [
+            "2016-01-04"
+          ]
+        },
+        {
+          "column": "number_of_reviews",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 195,
+          "max_length": 3,
+          "sample_values": [
+            "207",
+            "43",
+            "20"
+          ]
+        },
+        {
+          "column": "first_review",
+          "blank": 627,
+          "blank_pct": 16.42,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 984,
+          "max_length": 10,
+          "sample_values": [
+            "2011-11-01",
+            "2013-08-19",
+            "2014-07-30"
+          ]
+        },
+        {
+          "column": "last_review",
+          "blank": 627,
+          "blank_pct": 16.42,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 321,
+          "max_length": 10,
+          "sample_values": [
+            "2016-01-02",
+            "2015-12-29",
+            "2015-09-03"
+          ]
+        },
+        {
+          "column": "review_scores_rating",
+          "blank": 647,
+          "blank_pct": 16.95,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 42,
+          "max_length": 3,
+          "sample_values": [
+            "95",
+            "96",
+            "97"
+          ]
+        },
+        {
+          "column": "review_scores_accuracy",
+          "blank": 658,
+          "blank_pct": 17.23,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 7,
+          "max_length": 2,
+          "sample_values": [
+            "10",
+            "9",
+            "8"
+          ]
+        },
+        {
+          "column": "review_scores_cleanliness",
+          "blank": 653,
+          "blank_pct": 17.1,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 8,
+          "max_length": 2,
+          "sample_values": [
+            "10",
+            "9",
+            "8"
+          ]
+        },
+        {
+          "column": "review_scores_checkin",
+          "blank": 658,
+          "blank_pct": 17.23,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 8,
+          "max_length": 2,
+          "sample_values": [
+            "10",
+            "9",
+            "8"
+          ]
+        },
+        {
+          "column": "review_scores_communication",
+          "blank": 651,
+          "blank_pct": 17.05,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 8,
+          "max_length": 2,
+          "sample_values": [
+            "10",
+            "9",
+            "8"
+          ]
+        },
+        {
+          "column": "review_scores_location",
+          "blank": 655,
+          "blank_pct": 17.16,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 6,
+          "max_length": 2,
+          "sample_values": [
+            "9",
+            "10",
+            "8"
+          ]
+        },
+        {
+          "column": "review_scores_value",
+          "blank": 656,
+          "blank_pct": 17.18,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 8,
+          "max_length": 2,
+          "sample_values": [
+            "10",
+            "9",
+            "8"
+          ]
+        },
+        {
+          "column": "requires_license",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 1,
+          "max_length": 1,
+          "sample_values": [
+            "f"
+          ]
+        },
+        {
+          "column": "license",
+          "blank": 3818,
+          "blank_pct": 100.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 0,
+          "max_length": 0,
+          "sample_values": []
+        },
+        {
+          "column": "jurisdiction_names",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 1,
+          "max_length": 10,
+          "sample_values": [
+            "WASHINGTON"
+          ]
+        },
+        {
+          "column": "instant_bookable",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 2,
+          "max_length": 1,
+          "sample_values": [
+            "f",
+            "t"
+          ]
+        },
+        {
+          "column": "cancellation_policy",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 3,
+          "max_length": 8,
+          "sample_values": [
+            "moderate",
+            "strict",
+            "flexible"
+          ]
+        },
+        {
+          "column": "require_guest_profile_picture",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 2,
+          "max_length": 1,
+          "sample_values": [
+            "f",
+            "t"
+          ]
+        },
+        {
+          "column": "require_guest_phone_verification",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 2,
+          "max_length": 1,
+          "sample_values": [
+            "f",
+            "t"
+          ]
+        },
+        {
+          "column": "calculated_host_listings_count",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 18,
+          "max_length": 2,
+          "sample_values": [
+            "2",
+            "6",
+            "1"
+          ]
+        },
+        {
+          "column": "reviews_per_month",
+          "blank": 627,
+          "blank_pct": 16.42,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 660,
+          "max_length": 5,
+          "sample_values": [
+            "4.07",
+            "1.48",
+            "1.15"
+          ]
+        }
+      ]
+    },
+    "calendar.csv": {
+      "bytes": 36650955,
+      "sha256": "4da5e74ad30525295bb9e67a0108960f1ab0ddc372606abda8cd6380e9e242b3",
+      "physical_lines_incl_header": 1393571,
+      "logical_records": 1393570,
+      "columns": 4,
+      "column_names": [
+        "listing_id",
+        "date",
+        "available",
+        "price"
+      ],
+      "column_profile": [
+        {
+          "column": "listing_id",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 3818,
+          "max_length": 8,
+          "sample_values": [
+            "241032",
+            "953595",
+            "3308979"
+          ]
+        },
+        {
+          "column": "date",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 365,
+          "max_length": 10,
+          "sample_values": [
+            "2016-01-04",
+            "2016-01-05",
+            "2016-01-06"
+          ]
+        },
+        {
+          "column": "available",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 2,
+          "max_length": 1,
+          "sample_values": [
+            "t",
+            "f"
+          ]
+        },
+        {
+          "column": "price",
+          "blank": 459028,
+          "blank_pct": 32.94,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 669,
+          "max_length": 9,
+          "sample_values": [
+            "$85.00",
+            "$125.00",
+            "$154.00"
+          ]
+        }
+      ]
+    },
+    "reviews.csv": {
+      "bytes": 36592035,
+      "sha256": "54e3590a86919410e37af95a1fa415a3348ddef8f7dffb3460cbb6492630e7bf",
+      "physical_lines_incl_header": 148423,
+      "logical_records": 84849,
+      "columns": 6,
+      "column_names": [
+        "listing_id",
+        "id",
+        "date",
+        "reviewer_id",
+        "reviewer_name",
+        "comments"
+      ],
+      "column_profile": [
+        {
+          "column": "listing_id",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 3191,
+          "max_length": 8,
+          "sample_values": [
+            "7202016",
+            "3946674",
+            "7833113"
+          ]
+        },
+        {
+          "column": "id",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 84849,
+          "max_length": 8,
+          "sample_values": [
+            "38917982",
+            "39087409",
+            "39820030"
+          ]
+        },
+        {
+          "column": "date",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 1930,
+          "max_length": 10,
+          "sample_values": [
+            "2015-07-19",
+            "2015-07-20",
+            "2015-07-26"
+          ]
+        },
+        {
+          "column": "reviewer_id",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {},
+          "distinct_non_blank": 75730,
+          "max_length": 8,
+          "sample_values": [
+            "28943674",
+            "32440555",
+            "37722850"
+          ]
+        },
+        {
+          "column": "reviewer_name",
+          "blank": 0,
+          "blank_pct": 0.0,
+          "pseudo_null_tokens": {
+            "nan": 13,
+            "na": 4
+          },
+          "distinct_non_blank": 14380,
+          "max_length": 36
+        },
+        {
+          "column": "comments",
+          "blank": 17,
+          "blank_pct": 0.02,
+          "pseudo_null_tokens": {
+            "-": 1,
+            "n/a": 1
+          },
+          "distinct_non_blank": 84137,
+          "max_length": 3472
+        }
+      ]
+    }
+  },
+  "keys_and_integrity": {
+    "listings_id_unique": true,
+    "reviews_id_unique": true,
+    "calendar_listing_date_duplicates": 0,
+    "calendar_rows_per_listing_min": 365,
+    "calendar_rows_per_listing_max": 365,
+    "calendar_orphan_listing_ids": 0,
+    "listings_missing_calendar": 0,
+    "review_orphan_listing_ids": 0,
+    "listings_without_reviews": 627,
+    "review_dupes_same_listing_reviewer_date": 2,
+    "hosts": 2751,
+    "host_attribute_drift_across_listings": 0
+  },
+  "cross_file_consistency": {
+    "number_of_reviews_equals_review_rows": 3818,
+    "last_review_equals_max_review_date": 3191,
+    "listings_with_reviews": 3191,
+    "availability_window_matches_calendar": {
+      "availability_30": 3818,
+      "availability_60": 3818,
+      "availability_90": 3818,
+      "availability_365": 3818
+    },
+    "calendar_price_blank_iff_unavailable": true
+  },
+  "anomalies": {
+    "city_variants": {
+      "Seattle": 3810,
+      "West Seattle": 2,
+      "Seattle ": 2,
+      "Ballard, Seattle": 1,
+      "西雅图": 1,
+      "Phinney Ridge Seattle": 1,
+      "seattle": 1
+    },
+    "state_variants": {
+      "WA": 3817,
+      "wa": 1
+    },
+    "zipcode_blank": 7,
+    "zipcode_malformed": [
+      "99\n98122"
+    ],
+    "property_type_blank": 1,
+    "bathrooms_null": 16,
+    "bedrooms_null": 6,
+    "bedrooms_zero_studios": 372,
+    "beds_null": 1,
+    "guests_included_zero": 92,
+    "guests_included_gt_accommodates": 22,
+    "minimum_nights_gt_30": [
+      31,
+      1000
+    ],
+    "maximum_nights_gt_1125": [
+      1825,
+      100000
+    ],
+    "price_min": 20.0,
+    "price_max": 1000.0,
+    "price_with_thousands_separator": 1,
+    "calendar_price_with_thousands_separator": 697,
+    "host_response_rate_NA_literal": 521,
+    "host_response_time_NA_literal": 521,
+    "host_acceptance_rate_NA_literal": 771,
+    "host_fields_blank_listings": 2,
+    "host_verifications_none_or_empty": 3,
+    "amenities_empty_braces": 45,
+    "amenities_distinct": 41,
+    "amenity_counts": {
+      "Wireless Internet": 3667,
+      "Heating": 3627,
+      "Kitchen": 3423,
+      "Smoke Detector": 3281,
+      "Essentials": 3237,
+      "Dryer": 2997,
+      "Washer": 2992,
+      "Internet": 2811,
+      "Shampoo": 2670,
+      "TV": 2574,
+      "Carbon Monoxide Detector": 2485,
+      "Fire Extinguisher": 2196,
+      "Free Parking on Premises": 2167,
+      "Family/Kid Friendly": 1963,
+      "First Aid Kit": 1680,
+      "Cable TV": 1446,
+      "Indoor Fireplace": 886,
+      "Pets live on this property": 883,
+      "Hangers": 846,
+      "Elevator in Building": 785,
+      "Hair Dryer": 774,
+      "Laptop Friendly Workspace": 745,
+      "Iron": 742,
+      "Safety Card": 727,
+      "Air Conditioning": 677,
+      "24-Hour Check-in": 616,
+      "Buzzer/Wireless Intercom": 538,
+      "Dog(s)": 509,
+      "Pets Allowed": 472,
+      "Gym": 442,
+      "Cat(s)": 382,
+      "Hot Tub": 303,
+      "Wheelchair Accessible": 300,
+      "Breakfast": 291,
+      "Suitable for Events": 209,
+      "Pool": 159,
+      "Lock on Bedroom Door": 100,
+      "Doorman": 85,
+      "Smoking Allowed": 82,
+      "Other pet(s)": 51,
+      "Washer / Dryer": 2
+    },
+    "text_truncated_at_1000_chars": {
+      "summary": 3,
+      "space": 1090,
+      "description": 2857,
+      "neighborhood_overview": 217,
+      "notes": 72,
+      "transit": 97
+    },
+    "host_about_with_carriage_returns": 1242,
+    "listings_rated_but_no_rating": 20,
+    "license_all_blank": true,
+    "square_feet_blank_pct": 97.46,
+    "calendar_listings_fully_blocked_365": 95,
+    "calendar_listings_fully_open_365": 678,
+    "calendar_partial_month_2017_01_rows": 7636,
+    "reviews_blank_comments": 17,
+    "reviews_automated_cancellation_postings": 796,
+    "reviews_dated_before_host_since": 87,
+    "reviews_with_embedded_newlines": 18508,
+    "reviewer_names_that_pandas_default_would_nullify": {
+      "Nan": 13,
+      "Na": 4
+    }
+  },
+  "kpi_baselines": {
+    "_note": "Computed from the raw CSVs with the definitions in docs/04_kpi_catalog.md. Gold tables and DAX measures must reproduce these values (tolerance 0.01%).",
+    "K01_active_listings": 3818,
+    "K02_active_hosts": 2751,
+    "K03_multi_listing_host_listing_share_pct": 35.8,
+    "K04_entire_home_share_pct": 66.55,
+    "K05_top5_neighbourhood_listing_share_pct": 28.58,
+    "K06_professional_host_listing_share_pct_ge3": 20.74,
+    "K07_avg_asking_price_available_nights_usd": 137.94,
+    "K08_median_listing_base_price_usd": 100.0,
+    "K08b_avg_listing_base_price_usd": 127.98,
+    "K09_weekend_premium_pct_fri_sat_vs_other": 5.32,
+    "K10_seasonal_price_index_2016": {
+      "2016-01": 0.8812,
+      "2016-02": 0.901,
+      "2016-03": 0.9325,
+      "2016-04": 0.9793,
+      "2016-05": 1.0115,
+      "2016-06": 1.069,
+      "2016-07": 1.1025,
+      "2016-08": 1.0921,
+      "2016-09": 1.0385,
+      "2016-10": 0.9933,
+      "2016-11": 0.9836,
+      "2016-12": 0.9949
+    },
+    "K11_avg_price_per_guest_usd": 41.27,
+    "K12_avg_cleaning_fee_to_price_ratio_pct": 46.74,
+    "K13_dynamic_pricing_adoption_pct_of_listings_with_availability": 56.81,
+    "K14_forward_availability_rate_pct": 67.06,
+    "K15_unavailable_booked_or_blocked_rate_pct": 32.94,
+    "K16_est_occupancy_median_active_pct": 17.53,
+    "K16b_est_occupancy_mean_active_pct": 25.02,
+    "K17_est_nights_booked_total": 281767.0,
+    "K18_est_annual_revenue_total_usd": 31805316.0,
+    "K19_est_revenue_per_listing_usd": 8330.36,
+    "K20_inactive_listing_share_pct_no_review_ltm": 19.2,
+    "K21_avg_review_score_rating": 94.54,
+    "K22_share_rated_listings_ge95_pct": 63.8,
+    "K23_guest_reviews_total": 84053,
+    "K23_guest_reviews_by_year": {
+      "2009": 17,
+      "2010": 254,
+      "2011": 1169,
+      "2012": 3234,
+      "2013": 7010,
+      "2014": 20173,
+      "2015": 51977,
+      "2016": 219
+    },
+    "K23_guest_review_yoy_growth_2015_vs_2014_pct": 157.66,
+    "probable_duplicate_review_ids": [],
+    "same_day_repeat_review_ids": [
+      "55354340",
+      "55554854"
+    ],
+    "automated_postings_same_listing_reviewer_date_pairs": 1,
+    "K24_avg_reviews_per_month_reviewed_listings": 2.08,
+    "K27_host_cancellation_posting_rate_pct": 0.94,
+    "K29_superhost_listing_share_pct": 20.39,
+    "K29b_superhost_host_share_pct": 19.53,
+    "K30_avg_host_response_rate_pct_hosts": 94.6,
+    "K31_hosts_responding_within_hour_pct": 39.22,
+    "K32_identity_verified_host_share_pct": 75.19,
+    "K33_instant_bookable_share_pct": 15.48,
+    "K34_avg_host_tenure_years": 2.07,
+    "occupancy_model_parameters": {
+      "review_rate": 0.5,
+      "avg_stay_nights": 3.0,
+      "occupancy_cap": 0.7,
+      "stay_rule": "max(avg_stay, minimum_nights_model); minimum_nights_model = avg_stay when minimum_nights > 365 else minimum_nights",
+      "review_window": "2015-01-04..2016-01-03, excluding automated postings"
+    },
+    "listings_with_review_in_last_12m": 3085,
+    "listings_hitting_occupancy_cap": 322
+  }
+}
